@@ -1,0 +1,10 @@
+// ==UserScript==
+// @name         SealChat频道未读被动推送
+// @author       作者名
+// @version      1.0.0
+// @description  通过SealChat未读拉取接口，为SeaDice按群轮询并推送最新频道未读信息
+// @timestamp    1674477074
+// 2023/1/23
+// @license      MIT
+// @homepageURL  https://github.com/kagangtuya-star/sealdice-js-sealchat-digest-pull
+// ==/UserScript==
